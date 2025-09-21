@@ -1,0 +1,10 @@
+pandas
+matplotlib
+seaborn
+streamlit
+pandas
+matplotlib
+seaborn
+streamlit
+wordcloud
+
